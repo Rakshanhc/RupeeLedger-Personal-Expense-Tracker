@@ -1,0 +1,6 @@
+{
+  "name": "RupeeLedger — Personal Expense Tracker",
+  "description": "A clean, responsive single-file personal expense tracker in INR with full CRUD operations, category filtering, search, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
